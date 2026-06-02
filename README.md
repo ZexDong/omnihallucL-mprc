@@ -186,13 +186,3 @@ For the main deterministic reproduction, use:
 
 The code license is provided in `LICENSE`.
 
-## Citation
-
-```bibtex
-@inproceedings{omnihallucl_mprc,
-  title = {OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Calibration for Long-Form Omni Hallucination},
-  author = {Anonymous Authors},
-  booktitle = {Proceedings of EMNLP},
-  year = {2026}
-}
-```
