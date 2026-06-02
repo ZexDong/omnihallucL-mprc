@@ -172,16 +172,6 @@ python scripts/score_mprc.py \
   --no-text-prior
 ```
 
-## Reproducibility
-
-For the main deterministic reproduction, use:
-
-```bash
---selector original
---selector-jitter-pp 0
---seed 20260523
-```
-
 ## License
 
 The code license is provided in `LICENSE`.
