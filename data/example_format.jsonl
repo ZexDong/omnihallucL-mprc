@@ -1,0 +1,2 @@
+{"pair_id":"pair_0001","video_id":"example_video_id","query":"The narrator says the door opens before the lights turn off.","answer":"Yes","hallucination_main_type":"cross_modal_temporal","hallucination_subtype":"temporal_inversion","modality_required":"both","distance_bucket":"medium"}
+{"pair_id":"pair_0001","video_id":"example_video_id","query":"The narrator says the door opens after the lights turn off.","answer":"No","hallucination_main_type":"cross_modal_temporal","hallucination_subtype":"temporal_inversion","modality_required":"both","distance_bucket":"medium"}

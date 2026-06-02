@@ -1,0 +1,13 @@
+numpy==1.24.4
+scikit-learn==1.7.2
+joblib>=1.4
+torch==2.6.0
+transformers==4.56.2
+accelerate==0.26.1
+qwen-omni-utils==0.0.9
+qwen-vl-utils==0.0.11
+decord==0.6.0
+av==14.2.0
+soundfile==0.13.1
+librosa==0.11.0
+tqdm==4.67.1
